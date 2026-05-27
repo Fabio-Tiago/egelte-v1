@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: 'Manrope', system-ui, sans-serif;
+    --font-sans: 'Inter Tight', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #183d62;
+    background: #ffffff;
+    font-feature-settings: 'cv11', 'ss01', 'ss03';
+  }
+
+  ::selection {
+    background: #00c6dc;
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  .container-egelte {
+    @apply mx-auto w-full max-w-7xl px-6 lg:px-10;
+  }
+
+  .h-display {
+    @apply font-display tracking-snug leading-[1.04];
+  }
+
+  .label-eyebrow {
+    @apply font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-cyan-600;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-cyan-500 px-7 py-3.5 font-medium text-white transition-all duration-200 hover:bg-cyan-600 hover:gap-3;
+  }
+
+  .btn-ghost-light {
+    @apply inline-flex items-center gap-2 border border-white/30 bg-transparent px-7 py-3.5 font-medium text-white transition-all duration-200 hover:border-white hover:bg-white/10;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-ink-800 bg-transparent px-7 py-3.5 font-medium text-ink-800 transition-all duration-200 hover:bg-ink-800 hover:text-white;
+  }
+
+  .technical-line {
+    @apply relative before:absolute before:-left-4 before:top-1/2 before:h-px before:w-3 before:bg-cyan-500 before:content-[''];
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .mask-fade-r {
+    mask-image: linear-gradient(to right, black 70%, transparent);
+  }
+
+  .mask-fade-edges {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  }
+}

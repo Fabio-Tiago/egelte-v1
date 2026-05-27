@@ -1,0 +1,154 @@
+{
+  "Meta": {
+    "siteName": "Egelte Ingeniería",
+    "defaultTitle": "Egelte Ingeniería — Constructora de obras industriales",
+    "defaultDescription": "Hace más de 45 años entregando obras industriales de alta complejidad: almacenamiento, terminales portuarias, tanques, ingenios y generación de energía en todo Brasil."
+  },
+  "Nav": {
+    "home": "Inicio",
+    "aboutGroup": "Sobre",
+    "about": "Quiénes Somos",
+    "policies": "Políticas",
+    "transparency": "Transparencia",
+    "expertise": "Expertise",
+    "projects": "Portafolio",
+    "clients": "Clientes",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "careers": "Trabaja con Nosotros",
+    "suppliers": "Proveedores",
+    "quote": "Presupuesto",
+    "intranet": "Intranet",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "talkToUs": "Habla con Nosotros"
+  },
+  "Hero": {
+    "eyebrow": "Ingeniería Industrial · Desde 1979",
+    "titleStart": "Construimos la infraestructura que",
+    "titleAccent": "mueve a Brasil",
+    "subtitle": "Hace más de 45 años entregando obras de almacenamiento, terminales portuarias, ingenios e industrias con excelencia técnica y cumplimiento de plazos.",
+    "ctaPrimary": "Ver portafolio",
+    "ctaSecondary": "Solicitar presupuesto",
+    "scrollHint": "Desplázate para descubrir"
+  },
+  "Stats": {
+    "title": "Egelte en números",
+    "subtitle": "Cuatro décadas construyendo la infraestructura industrial brasileña.",
+    "items": {
+      "years": { "value": "45+", "label": "Años en el mercado" },
+      "projects": { "value": "500+", "label": "Obras entregadas" },
+      "segments": { "value": "7", "label": "Segmentos de actuación" },
+      "coverage": { "value": "100%", "label": "Cobertura nacional" }
+    }
+  },
+  "Segments": {
+    "eyebrow": "Áreas de Actuación",
+    "title": "Soluciones completas en ingeniería industrial",
+    "subtitle": "Actuamos en todo el territorio nacional con experiencia técnica en siete segmentos estratégicos para el agronegocio y la industria.",
+    "items": {
+      "warehousing": {
+        "title": "Almacenamiento",
+        "desc": "Almacenes graneleros, silos y estructuras para granos, azúcar y fertilizantes."
+      },
+      "ports": {
+        "title": "Terminales Portuarias",
+        "desc": "Terminales retro-portuarias y estructuras de transbordo de alta capacidad."
+      },
+      "tanks": {
+        "title": "Tanques",
+        "desc": "Tanques de almacenamiento para combustibles, etanol y derivados químicos."
+      },
+      "sugar": {
+        "title": "Ingenios Azucareros y Alcoholeros",
+        "desc": "Construcción y ampliación de unidades sucroenergéticas completas."
+      },
+      "energy": {
+        "title": "Generación de Energía",
+        "desc": "Obras civiles para termoeléctricas, hidroeléctricas y subestaciones."
+      },
+      "industrial": {
+        "title": "Obras Industriales",
+        "desc": "Industrias en general, naves, galpones y estructuras pesadas."
+      },
+      "fertilizer": {
+        "title": "Fertilizantes",
+        "desc": "Fábricas y almacenes especializados en fertilizantes y nutrientes."
+      }
+    },
+    "learnMore": "Conocer más"
+  },
+  "About": {
+    "eyebrow": "Sobre Nosotros",
+    "title": "Tradición construyendo el futuro",
+    "p1": "Desde 1979, Egelte Ingeniería se consolidó como referencia nacional en obras industriales complejas. Combinamos la experiencia de cuatro décadas con tecnología, procesos certificados y un equipo técnico altamente calificado.",
+    "p2": "Cada obra se planifica y ejecuta con rigor técnico, transparencia y compromiso con los plazos, principios que sostienen relaciones de confianza con nuestros clientes en todo el país.",
+    "checks": {
+      "team": "Ingeniería propia con equipo sénior",
+      "national": "Actuación en todo el territorio nacional",
+      "rigor": "Rigor técnico y cumplimiento de plazos",
+      "transparency": "Informe de Transparencia publicado anualmente"
+    },
+    "cta": "Conoce nuestra historia",
+    "imageTag": "Almacén X — Puerto de Santos/SP"
+  },
+  "Clients": {
+    "eyebrow": "Clientes que confían en Egelte",
+    "title": "Alianzas construidas con excelencia",
+    "subtitle": "Atendemos referencias del agronegocio, energía y logística en todo el país."
+  },
+  "BlogTeaser": {
+    "eyebrow": "Blog & Contenido",
+    "title": "Insights de ingeniería industrial",
+    "subtitle": "Contenido técnico sobre tendencias, tecnologías y casos del sector.",
+    "viewAll": "Ver todos los artículos",
+    "readMore": "Leer artículo",
+    "posts": {
+      "p1": {
+        "category": "Almacenamiento",
+        "title": "Tendencias en almacenes graneleros para la cosecha 2026/27",
+        "date": "15 May 2026"
+      },
+      "p2": {
+        "category": "Portuario",
+        "title": "Cómo dimensionar terminales retro-portuarias eficientes",
+        "date": "10 May 2026"
+      },
+      "p3": {
+        "category": "Energía",
+        "title": "Infraestructura para generación distribuida en el agronegocio",
+        "date": "02 May 2026"
+      }
+    }
+  },
+  "CTABand": {
+    "title": "¿Listo para tu próximo proyecto?",
+    "subtitle": "Habla con nuestro equipo técnico y recibe un diagnóstico en hasta 48h.",
+    "button": "Solicitar presupuesto"
+  },
+  "Footer": {
+    "tagline": "Construyendo la infraestructura industrial de Brasil hace más de 45 años.",
+    "company": "Empresa",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados.",
+    "developedBy": "Desarrollado con tecnología"
+  },
+  "WhatsApp": {
+    "label": "Habla con nosotros por WhatsApp",
+    "tooltip": "Resuelve tus dudas por WhatsApp"
+  },
+  "Languages": {
+    "label": "Idioma",
+    "pt": "Português",
+    "en": "English",
+    "es": "Español"
+  },
+  "Pages": {
+    "underConstruction": {
+      "title": "Esta página está en desarrollo",
+      "subtitle": "Estamos trabajando para traer este contenido pronto.",
+      "back": "Volver al inicio"
+    }
+  }
+}

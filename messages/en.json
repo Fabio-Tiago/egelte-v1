@@ -1,0 +1,154 @@
+{
+  "Meta": {
+    "siteName": "Egelte Engineering",
+    "defaultTitle": "Egelte Engineering — Industrial construction company",
+    "defaultDescription": "For over 45 years delivering high-complexity industrial works: storage, port terminals, tanks, sugar mills and power generation across Brazil."
+  },
+  "Nav": {
+    "home": "Home",
+    "aboutGroup": "About",
+    "about": "About Us",
+    "policies": "Policies",
+    "transparency": "Transparency",
+    "expertise": "Expertise",
+    "projects": "Portfolio",
+    "clients": "Clients",
+    "blog": "Blog",
+    "contact": "Contact",
+    "careers": "Careers",
+    "suppliers": "Suppliers",
+    "quote": "Get a Quote",
+    "intranet": "Intranet",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "talkToUs": "Talk to Us"
+  },
+  "Hero": {
+    "eyebrow": "Industrial Engineering · Since 1979",
+    "titleStart": "We build the infrastructure that",
+    "titleAccent": "moves Brazil forward",
+    "subtitle": "For over 45 years delivering storage facilities, port terminals, sugar mills and industrial plants with technical excellence and strict deadlines.",
+    "ctaPrimary": "View portfolio",
+    "ctaSecondary": "Request a quote",
+    "scrollHint": "Scroll to discover"
+  },
+  "Stats": {
+    "title": "Egelte in numbers",
+    "subtitle": "Four decades building Brazil's industrial infrastructure.",
+    "items": {
+      "years": { "value": "45+", "label": "Years in business" },
+      "projects": { "value": "500+", "label": "Projects delivered" },
+      "segments": { "value": "7", "label": "Industry segments" },
+      "coverage": { "value": "100%", "label": "National coverage" }
+    }
+  },
+  "Segments": {
+    "eyebrow": "Areas of Expertise",
+    "title": "Complete solutions in industrial engineering",
+    "subtitle": "We operate nationwide with technical expertise across seven strategic segments for agribusiness and industry.",
+    "items": {
+      "warehousing": {
+        "title": "Storage Facilities",
+        "desc": "Grain warehouses, silos and structures for grains, sugar and fertilizers."
+      },
+      "ports": {
+        "title": "Port Terminals",
+        "desc": "Retro-port terminals and high-capacity transshipment structures."
+      },
+      "tanks": {
+        "title": "Tank Storage",
+        "desc": "Storage tanks for fuels, ethanol and chemical derivatives."
+      },
+      "sugar": {
+        "title": "Sugar and Ethanol Mills",
+        "desc": "Construction and expansion of complete sugarcane processing units."
+      },
+      "energy": {
+        "title": "Power Generation",
+        "desc": "Civil works for thermal plants, hydroelectric plants and substations."
+      },
+      "industrial": {
+        "title": "Industrial Works",
+        "desc": "General industry, warehouses, sheds and heavy structures."
+      },
+      "fertilizer": {
+        "title": "Fertilizers",
+        "desc": "Specialized factories and warehouses for fertilizers and nutrients."
+      }
+    },
+    "learnMore": "Learn more"
+  },
+  "About": {
+    "eyebrow": "About Us",
+    "title": "Tradition building the future",
+    "p1": "Since 1979, Egelte Engineering has established itself as a national reference in complex industrial works. We combine four decades of experience with technology, certified processes and a highly qualified technical team.",
+    "p2": "Every project is planned and executed with technical rigor, transparency and commitment to deadlines — principles that sustain trust-based relationships with our clients throughout the country.",
+    "checks": {
+      "team": "In-house engineering with senior team",
+      "national": "Operations across all Brazilian territory",
+      "rigor": "Technical rigor and deadline compliance",
+      "transparency": "Annual Transparency Report published"
+    },
+    "cta": "Discover our story",
+    "imageTag": "Warehouse X — Port of Santos/SP"
+  },
+  "Clients": {
+    "eyebrow": "Clients who trust Egelte",
+    "title": "Partnerships built with excellence",
+    "subtitle": "We serve leading agribusiness, energy and logistics companies across the country."
+  },
+  "BlogTeaser": {
+    "eyebrow": "Blog & Insights",
+    "title": "Industrial engineering insights",
+    "subtitle": "Technical content on trends, technologies and case studies from the industry.",
+    "viewAll": "View all articles",
+    "readMore": "Read article",
+    "posts": {
+      "p1": {
+        "category": "Storage",
+        "title": "Trends in grain warehouses for the 2026/27 harvest",
+        "date": "May 15, 2026"
+      },
+      "p2": {
+        "category": "Port",
+        "title": "How to size efficient retro-port terminals",
+        "date": "May 10, 2026"
+      },
+      "p3": {
+        "category": "Energy",
+        "title": "Infrastructure for distributed generation in agribusiness",
+        "date": "May 02, 2026"
+      }
+    }
+  },
+  "CTABand": {
+    "title": "Ready for your next project?",
+    "subtitle": "Talk to our technical team and get a diagnostic within 48 hours.",
+    "button": "Request a quote"
+  },
+  "Footer": {
+    "tagline": "Building Brazil's industrial infrastructure for over 45 years.",
+    "company": "Company",
+    "projects": "Projects",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "developedBy": "Powered by"
+  },
+  "WhatsApp": {
+    "label": "Chat with us on WhatsApp",
+    "tooltip": "Get answers via WhatsApp"
+  },
+  "Languages": {
+    "label": "Language",
+    "pt": "Português",
+    "en": "English",
+    "es": "Español"
+  },
+  "Pages": {
+    "underConstruction": {
+      "title": "This page is under construction",
+      "subtitle": "We are working to bring this content soon.",
+      "back": "Back to home"
+    }
+  }
+}
