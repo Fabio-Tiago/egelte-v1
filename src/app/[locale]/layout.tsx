@@ -8,6 +8,17 @@ import { Footer } from '@/components/layout/Footer';
 import { WhatsAppFloat } from '@/components/layout/WhatsAppFloat';
 import '../globals.css';
 
+// Aceita a env com ou sem https:// e nunca derruba o build por URL malformada.
+function siteUrl(): URL {
+  const raw = (process.env.NEXT_PUBLIC_SITE_URL ?? '').trim();
+  const comEsquema = raw && !/^https?:\/\//i.test(raw) ? `https://${raw}` : raw;
+  try {
+    return new URL(comEsquema || 'https://www.egelte.com.br');
+  } catch {
+    return new URL('https://www.egelte.com.br');
+  }
+}
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -26,7 +37,7 @@ export async function generateMetadata({
       template: `%s · ${t('siteName')}`,
     },
     description: t('defaultDescription'),
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.egelte.com.br'),
+    metadataBase: siteUrl(),
     icons: {
       icon: '/favicon-egelte.png',
       apple: '/favicon-egelte.png',
